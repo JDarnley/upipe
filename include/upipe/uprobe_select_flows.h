@@ -35,7 +35,9 @@ enum uprobe_selflow_type {
     /** sound flows */
     UPROBE_SELFLOW_SOUND,
     /** sub picture flows */
-    UPROBE_SELFLOW_SUBPIC
+    UPROBE_SELFLOW_SUBPIC,
+    /** all block flows even ones selected by PIC and SOUND */
+    UPROBE_SELFLOW_BLOCK
 };
 
 /** @This allocates a new uprobe_selflow structure.

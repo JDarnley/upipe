@@ -112,6 +112,8 @@ static bool uprobe_selflow_check_def(struct uprobe *uprobe, const char *def)
         case UPROBE_SELFLOW_SUBPIC:
             return !ubase_ncmp(def, "pic.sub.") ||
                    strstr(def, ".pic.sub.") != NULL;
+        case UPROBE_SELFLOW_BLOCK:
+            return !ubase_ncmp(def, "block.");
         default:
             return false;
     }
